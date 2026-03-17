@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://medium.com/data-science/https-towardsdatascience-com-algorithmic-trading-using-sentiment-analysis-on-news-articles-83db77966704",
+    "name": "Algorithmic Trading using Sentiment Analysis on News",
+    "snippet": "Algorithmic Trading using Sentiment Analysis on News ... VADER however is focused on social media and short texts unlike Financial News which are ...",
+    "host_name": "medium.com",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.itm-conferences.org/articles/itmconf/pdf/2024/11/itmconf_icaetm2024_01011.pdf",
+    "name": "Algorithmic Trading and Sentiment Analysis in Indian Stock",
+    "snippet": "2024 · Cited by 2 — Researchers have shown that extracting the sentiment from news articles, social media, and financial reports improves the aptness for predicting stock prices. 8 pages",
+    "host_name": "www.itm-conferences.org",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.swastika.co.in/blog/how-sentiment-analysis-is-used-in-algo-trading",
+    "name": "How Sentiment Analysis is Used in Algo Trading",
+    "snippet": "13 Mar 2024 — Enhance your algorithmic trading with sentiment analysis . Leverage market sentiment data for smarter, more informed trading decisions.",
+    "host_name": "www.swastika.co.in",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.researchgate.net/publication/394293232_Leveraging_Social_Media_Sentiment_for_Predictive_Algorithmic_Trading_Strategies",
+    "name": "(PDF) Leveraging Social Media Sentiment for Predictive",
+    "snippet": "This study investigates how social media sentiment derived from Reddit comments can be used to enhance investment decisions in a way that offers higher ...",
+    "host_name": "www.researchgate.net",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://cs229.stanford.edu/proj2017/final-reports/5222284.pdf",
+    "name": "Algorithmic Trading using Sentiment Analysis and",
+    "snippet": "Cited by 7 — The major strength of these researches is that they are trying to investigate the best possible learning algorithm so that automated trading can be performed. 6 pages",
+    "host_name": "cs229.stanford.edu",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://journals.sagepub.com/doi/10.1177/21582440251369559",
+    "name": "How Sentiment Indicators Improve Algorithmic Trading",
+    "snippet": "20 Sept 2025 — This study explores the hypothesis that sentiment indicators can enhance the performance of algorithmic trading strategies.",
+    "host_name": "journals.sagepub.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://bluechipalgos.com/blog/incorporating-news-sentiment-into-trading-algorithms",
+    "name": "Incorporating News Sentiment into Trading Algorithms – Blog",
+    "snippet": "18 Sept 2025 — News Sentiment Analysis is simply defined as the use of Natural Language Processing (NLP) and Machine Learning (ML) to assess sentiment ( ...",
+    "host_name": "bluechipalgos.com",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.sciencedirect.com/science/article/pii/S0957417425020445",
+    "name": "GNN-based social media sentiment analysis for stock",
+    "snippet": "2025 · Cited by 8 — This study introduces a novel approach that utilises graph neural networks (GNNs) for sentiment analysis to enhance stock market predictions.\nBy integrating social media sentiment analysis with traditional financial indicators, we develop a comprehensive model that accurately captures market sentiment dynamics.",
+    "host_name": "www.sciencedirect.com",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://dl.acm.org/doi/full/10.1145/3767052.3767062",
+    "name": "Application of news sentiment analysis algorithm based on",
+    "snippet": "2025 — This paper proposes a news sentiment analysis algorithm (AANSA) based on attention mechanism, which extracts sentiment features through a three- ...",
+    "host_name": "dl.acm.org",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://robots4forex.com/algorithmic-trading/sentiment-analysis-in-algorithmic-trading-using-news-and-social-media-for-trading-signals",
+    "name": "Sentiment Analysis in Algo Trading: News and Social Signals",
+    "snippet": "Learn how to use sentiment analysis in algorithmic trading. This guide explains time-indexed data integration in MQL4, with real-world tips for XML and JSON.",
+    "host_name": "robots4forex.com",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

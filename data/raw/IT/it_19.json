@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://medium.com/leading-literally/how-to-document-software-architecture-decisions-9529a3a3efb6",
+    "name": "How to Document Software Architecture Decisions",
+    "snippet": "Part of maintaining quality architecture requires an understanding of how the current architecture has evolved over time , and what the decisions ... Read more",
+    "host_name": "medium.com",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.researchgate.net/publication/220864796_Software_Architecture_as_a_Set_of_Architectural_Design_Decisions",
+    "name": "Software Architecture as a Set of Architectural Design",
+    "snippet": "In this paper, a new perspective on software architecture is presented, which views software architecture as a composition of a set of explicit design decisions ... Read more",
+    "host_name": "www.researchgate.net",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.thoughtworks.com/en-in/insights/blog/architecture/software-architecture-decisions-andrew-harmel-law",
+    "name": "Software architecture decisions: who should be involved?",
+    "snippet": "4 Feb 2025 — In it, he argues for and outlines how software architecture decision-making can be decentralized to empower software developers and others — ... Read more",
+    "host_name": "www.thoughtworks.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.mecs-press.org/ijmsc/ijmsc-v9-n4/v9n4-5.html",
+    "name": "A Decision-Making Technique for Software Architecture",
+    "snippet": "This study introduces a new approach to the decision-making model, wherein software architecture design is viewed based on specific decisions . Read more",
+    "host_name": "www.mecs-press.org",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.utdallas.edu/~chung/SA/zz-Impreso-architecture_decisions-tyree-05.pdf",
+    "name": "Architecture Decisions",
+    "snippet": "Cited by 612 — Why architecture decisions ? Decisions. We make them every day. Some are big, some small. So what's the big deal? In most architecture development processes ... Read more 9 pages",
+    "host_name": "www.utdallas.edu",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://dl.acm.org/doi/10.1016/j.scico.2025.103302",
+    "name": "Software architecture decision-making process",
+    "snippet": "2025 — For this reason, this study presents the architecture decision-making from the view of Brazilian software practitioners. The results are a ... Read more",
+    "host_name": "dl.acm.org",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://arxiv.org/pdf/1610.09240",
+    "name": "Software Architecture Decision-Making Practices and",
+    "snippet": "2016 · Cited by 62 — The objective of this case study is to understand the current state of software architecture decision-making in the industrial context in order to provide ... Read more\nIn this paper, we study the current software architecture decision-making practices in the industry using a case study conducted among professional software architects in three different companies in Europe.",
+    "host_name": "arxiv.org",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.mdpi.com/1424-8220/22/3/1252",
+    "name": "Lightweight Software Architecture Evaluation for Industry",
+    "snippet": "2022 · Cited by 31 — This exploratory research aims to identify the features and characteristics that enable lightweight SA evaluations in the industry. Q2: What are the differences ... Read more",
+    "host_name": "www.mdpi.com",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://medium.com/decathlondigital/software-architecture-architecture-decision-record-c4-11ceff211baf",
+    "name": "Software Architecture: Architecture Decision Record & C4",
+    "snippet": "Let's now examine how to capture architectural decisions thanks to Architecture Decision Records and C4 diagram-as-code solutions. Series ... Read more",
+    "host_name": "medium.com",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.sciencedirect.com/science/article/pii/S016412121830267X",
+    "name": "Empirical research for software architecture decision making",
+    "snippet": "We analyzed research papers on software architecture decision making. We classified the papers according to different sub-dimensions of empirical research design like research logic, research purpose, research methodology and process.",
+    "host_name": "www.sciencedirect.com",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://www.researchgate.net/publication/282298117_Sentiment_Analysis_on_Social_Media_for_Stock_Movement_Prediction",
+    "name": "(PDF) Sentiment Analysis on Social Media for Stock",
+    "snippet": "Apr 9, 2024 — Social media platforms have additionally supplemented the scope of sentiment analysis in financial market prediction . Nguyen et al. (2015) ... Read more",
+    "host_name": "www.researchgate.net",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-032-06179-9_5",
+    "name": "Stock Market Prediction with Social Media Sentiment Analysis",
+    "snippet": "2026 — The purpose is to find out if there is a correlation between social media sentiment and stock prices . The Stock Price Predictor module uses the ... Read more",
+    "host_name": "link.springer.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://cepr.org/voxeu/columns/twitter-sentiment-and-stock-market-movements-predictive-power-social-media",
+    "name": "Twitter sentiment and stock market movements",
+    "snippet": "Mar 26, 2025 — The findings suggest that tweet-based sentiment strongly predicts market trends in both developed and emerging markets. Read more",
+    "host_name": "cepr.org",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://ieeexplore.ieee.org/document/10345902",
+    "name": "Forecasting Stock Market Alternations Using Social Media",
+    "snippet": "2023 · Cited by 10 — This study contributes to the expanding research on predicting stock market volatility through the utilization of social media sentiment analysis and deep ... Read more",
+    "host_name": "ieeexplore.ieee.org",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.sciencedirect.com/science/article/pii/S1877050923000868",
+    "name": "Stock Prediction by Integrating Sentiment Scores of",
+    "snippet": "2023 · Cited by 129 — In this paper, a machine learning model is proposed where the financial news is used along with historical stock price data to predict upcoming stock prices. Read more",
+    "host_name": "www.sciencedirect.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5372884",
+    "name": "Sentiment Analysis and Stock Price Prediction Using",
+    "snippet": "2025 — This report delves into the methodologies, practical applications, and inherent challenges of using textual sentiment to predict stock price ... Read more",
+    "host_name": "papers.ssrn.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://github.com/hipstermartin/Stock-trend-prediction-based-on-social-media-articles",
+    "name": "Stock-trend-prediction-based-on-social-media-articles",
+    "snippet": "This is a project that uses machine learning and sentiment analysis to predict stock trends based on social media articles, specifically tweets. Read more",
+    "host_name": "github.com",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1234/final-reports/final-report-170049613.pdf",
+    "name": "Tweet Sentiment Analysis to Predict Stock Market",
+    "snippet": "In this project, we aim to develop an NLP model that can predict the stock market of certain stocks by analyzing Twitter sentiment using a transformer based ... Read more 8 pages",
+    "host_name": "web.stanford.edu",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.mdpi.com/2504-2289/9/10/263",
+    "name": "Chinese Financial News Analysis for Sentiment and Stock",
+    "snippet": "2025 · Cited by 2 — This study develops a joint framework to perform sentiment classification and short-term stock price prediction using Chinese financial news from Taiwan's top ... Read more",
+    "host_name": "www.mdpi.com",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://dl.acm.org/doi/10.1145/3785706.3785731",
+    "name": "A Literature Review on Stock Price Prediction by",
+    "snippet": "Jan 19, 2026 — This paper reviews how social media and news sentiment can be integrated with market indicators to improve stock prediction, with emphasis ... Read more",
+    "host_name": "dl.acm.org",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

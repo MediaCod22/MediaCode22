@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://blogs.cisco.com/learning/the-rise-and-rise-of-devops-adoption",
+    "name": "The Rise and Rise of DevOps Adoption - Cisco Blogs",
+    "snippet": "23 Feb 2023 — DevOps has become one of the most sought-after cultures to be adopted by organizations, with DevOps engineering roles among the IT industry's highest in demand.",
+    "host_name": "blogs.cisco.com",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://arxiv.org/pdf/2211.09390",
+    "name": "A Study of Adoption and Effects of DevOps Practices",
+    "snippet": "2022 · Cited by 32 — Abstract—Many organizations adopt DevOps practices and tools in order to break down silos within the organization,.",
+    "host_name": "arxiv.org",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.researchgate.net/publication/354723296_DevOps_Adoption_Eight_Emergent_Perspectives",
+    "name": "(PDF) DevOps Adoption: Eight Emergent Perspectives",
+    "snippet": "20 Sept 2021 — DevOps is an approach based on lean and agile principles in which business, development, operations, and quality teams cooperate to deliver ...",
+    "host_name": "www.researchgate.net",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/considerations/devops-principles-and-practices",
+    "name": "DevOps considerations - Cloud Adoption Framework",
+    "snippet": "31 May 2024 — This article provides considerations and recommendations for DevOps in Azure landing zones. What is DevOps . DevOps is the union of people, ...",
+    "host_name": "learn.microsoft.com",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://skillfloor.medium.com/challenges-and-solutions-in-devops-adoption-a542d7b6d488",
+    "name": "Challenges and Solutions in DevOps Adoption | by Skillfloor",
+    "snippet": "In this article, we delve into some of the key challenges faced during the adoption of DevOps and present effective solutions to overcome them.",
+    "host_name": "skillfloor.medium.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.sciencedirect.com/science/article/pii/S092054892300048X",
+    "name": "Is it worth adopting DevOps practices in Global Software",
+    "snippet": "2023 · Cited by 54 — The authors detected 11 potential impediments to its adoption , and it was eventually concluded that it would be necessary to carry out more research on this ...",
+    "host_name": "www.sciencedirect.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://icrrd.com/public/media/27-03-2023-153832DevOps%20Adoption.pdf",
+    "name": "DevOps Adoption Guidelines, Challenges, and Benefits",
+    "snippet": "Cited by 8 — In one of their cases , a company adopting DevOps had difficulties related to the technologies and platforms they used in their implementation. 23 pages",
+    "host_name": "icrrd.com",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://appinventiv.com/blog/devops-adoption-and-implementation",
+    "name": "DevOps Adoption and Implementation",
+    "snippet": "6 Nov 2025 — Discover the roadmap, challenges, and future trends of DevOps adoption and implementation for enterprises seeking digital transformation.",
+    "host_name": "appinventiv.com",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.xenonstack.com/blog/enterprise-devops",
+    "name": "Enterprise DevOps - Adoption Strategy and Best Practices",
+    "snippet": "2 Dec 2025 — Enterprise DevOps extends DevOps practices to large-scale businesses, integrating automation, AI-driven insights, and cloud-native solutions for enhanced ...",
+    "host_name": "www.xenonstack.com",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.tandfonline.com/doi/full/10.1080/23311916.2022.2083474",
+    "name": "DevOps adoption: Insights from a large European Telco",
+    "snippet": "2022 · Cited by 29 — This article presents the results of an in-depth case study in a large telecommunications company, focusing on DevOps ' pre- adoption , adoption , and post- adoption ...",
+    "host_name": "www.tandfonline.com",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

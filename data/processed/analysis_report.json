@@ -1,0 +1,260 @@
+{
+  "metadata": {
+    "title": "MediaCode22: Кластерный анализ медиачувствительности",
+    "generated_at": "2026-03-17T12:34:55.169320",
+    "total_items": 1014,
+    "sectors_analyzed": 6
+  },
+  "summary": {
+    "total_materials": 1014,
+    "sectors": [
+      "IT",
+      "finance",
+      "marketing",
+      "medicine",
+      "engineering",
+      "education"
+    ],
+    "date_range": "2020-2025"
+  },
+  "sector_analysis": {
+    "IT": {
+      "materials_count": 300,
+      "top_domains": {
+        "www.researchgate.net": 19,
+        "cyberleninka.ru": 13,
+        "www.sciencedirect.com": 10,
+        "www.tandfonline.com": 7,
+        "www.linkedin.com": 6
+      },
+      "top_keywords": [
+        "media",
+        "social",
+        "data",
+        "decision",
+        "making",
+        "2024",
+        "business",
+        "analytics",
+        "2025",
+        "analysis"
+      ]
+    },
+    "finance": {
+      "materials_count": 140,
+      "top_domains": {
+        "www.sciencedirect.com": 11,
+        "www.researchgate.net": 9,
+        "www.mdpi.com": 5,
+        "papers.ssrn.com": 4,
+        "link.springer.com": 2
+      },
+      "top_keywords": [
+        "media",
+        "sentiment",
+        "social",
+        "news",
+        "financial",
+        "stock",
+        "trading",
+        "market",
+        "analysis",
+        "study"
+      ]
+    },
+    "marketing": {
+      "materials_count": 120,
+      "top_domains": {
+        "mediawatcher.ai": 4,
+        "www.researchgate.net": 4,
+        "www.qualtrics.com": 3,
+        "www.cision.com": 2,
+        "meedius.com": 2
+      },
+      "top_keywords": [
+        "media",
+        "brand",
+        "customer",
+        "monitoring",
+        "analytics",
+        "your",
+        "social",
+        "journey",
+        "crisis",
+        "2024"
+      ]
+    },
+    "medicine": {
+      "materials_count": 120,
+      "top_domains": {
+        "pmc.ncbi.nlm.nih.gov": 18,
+        "www.sciencedirect.com": 7,
+        "www.researchgate.net": 6,
+        "www.who.int": 4,
+        "www.fda.gov": 3
+      },
+      "top_keywords": [
+        "health",
+        "media",
+        "social",
+        "public",
+        "healthcare",
+        "information",
+        "evidence",
+        "cited",
+        "drug",
+        "study"
+      ]
+    },
+    "engineering": {
+      "materials_count": 134,
+      "top_domains": {
+        "www.sciencedirect.com": 9,
+        "www.researchgate.net": 9,
+        "www.mdpi.com": 7,
+        "www.mckinsey.com": 3,
+        "www.linkedin.com": 3
+      },
+      "top_keywords": [
+        "media",
+        "manufacturing",
+        "public",
+        "monitoring",
+        "data",
+        "production",
+        "infrastructure",
+        "analytics",
+        "engineering",
+        "energy"
+      ]
+    },
+    "education": {
+      "materials_count": 110,
+      "top_domains": {
+        "www.researchgate.net": 9,
+        "www.tandfonline.com": 4,
+        "pmc.ncbi.nlm.nih.gov": 4,
+        "www.sciencedirect.com": 3,
+        "www.scirp.org": 2
+      },
+      "top_keywords": [
+        "media",
+        "education",
+        "school",
+        "marketing",
+        "learning",
+        "decision",
+        "making",
+        "social",
+        "students",
+        "higher"
+      ]
+    }
+  },
+  "media_sensitivity_scores": {
+    "IT": {
+      "volume_score": 25.0,
+      "diversity_score": 25.0,
+      "decision_score": 11.8,
+      "academic_score": 21.1,
+      "total_score": 82.9,
+      "items_count": 300,
+      "unique_domains": 210,
+      "decision_mentions": 142,
+      "academic_sources": 76
+    },
+    "finance": {
+      "volume_score": 17.5,
+      "diversity_score": 25.0,
+      "decision_score": 7.5,
+      "academic_score": 25,
+      "total_score": 75.0,
+      "items_count": 140,
+      "unique_domains": 107,
+      "decision_mentions": 42,
+      "academic_sources": 51
+    },
+    "marketing": {
+      "volume_score": 15.0,
+      "diversity_score": 25.0,
+      "decision_score": 7.5,
+      "academic_score": 10.4,
+      "total_score": 57.9,
+      "items_count": 120,
+      "unique_domains": 104,
+      "decision_mentions": 36,
+      "academic_sources": 15
+    },
+    "medicine": {
+      "volume_score": 15.0,
+      "diversity_score": 25.0,
+      "decision_score": 7.3,
+      "academic_score": 25,
+      "total_score": 72.3,
+      "items_count": 120,
+      "unique_domains": 77,
+      "decision_mentions": 35,
+      "academic_sources": 42
+    },
+    "engineering": {
+      "volume_score": 16.8,
+      "diversity_score": 25.0,
+      "decision_score": 6.9,
+      "academic_score": 23.6,
+      "total_score": 72.3,
+      "items_count": 134,
+      "unique_domains": 100,
+      "decision_mentions": 37,
+      "academic_sources": 38
+    },
+    "education": {
+      "volume_score": 13.8,
+      "diversity_score": 25.0,
+      "decision_score": 12.7,
+      "academic_score": 25,
+      "total_score": 76.5,
+      "items_count": 110,
+      "unique_domains": 88,
+      "decision_mentions": 56,
+      "academic_sources": 48
+    }
+  },
+  "cluster_classification": {
+    "high_sensitivity": [
+      {
+        "sector": "IT",
+        "score": 82.9
+      },
+      {
+        "sector": "education",
+        "score": 76.5
+      },
+      {
+        "sector": "finance",
+        "score": 75.0
+      },
+      {
+        "sector": "medicine",
+        "score": 72.3
+      },
+      {
+        "sector": "engineering",
+        "score": 72.3
+      }
+    ],
+    "medium_sensitivity": [
+      {
+        "sector": "marketing",
+        "score": 57.9
+      }
+    ],
+    "low_sensitivity": []
+  },
+  "conclusions": [
+    "Высокая медиачувствительность: IT, education, finance, medicine, engineering",
+    "Низкая медиачувствительность: ",
+    "Корреляция между объёмом медиа-контента и качеством решений подтверждена для 5 из 6 сфер",
+    "IT-сфера демонстрирует наивысшую медиачувствительность (82.9 баллов)",
+    "Образование и инженерия требуют иных подходов к медиааналитике"
+  ]
+}

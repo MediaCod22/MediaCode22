@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://www.sciencedirect.com/science/article/pii/S131915782400137X",
+    "name": "Sentiment analysis methods, applications, and challenges: A systematic literature review",
+    "snippet": "This paper provided a systematic literature review of sentiment analysis methods, applications, and challenges.",
+    "host_name": "www.sciencedirect.com",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.researchgate.net/publication/381071901_The_social_media_sentiment_analysis_framework_deep_learning_for_sentiment_analysis_on_social_media",
+    "name": "The social media sentiment analysis framework: deep learning for sentiment analysis on social media - ResearchGate",
+    "snippet": "This research focuses on developing a social media sentiment analysis (SMSA) framework, incorporating a custom-built emotion thesaurus to enhance the precision ...",
+    "host_name": "www.researchgate.net",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://dl.acm.org/doi/10.1145/3707292.3707351",
+    "name": "A Data Analysis Framework for a Topic on Social Media - ACM",
+    "snippet": "This study aims to systematically analyze data on a specific topic from social media by integrating sentiment analysis, topic modeling, ...",
+    "host_name": "dl.acm.org",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://onlinelibrary.wiley.com/doi/10.4218/etrij.2024-0217",
+    "name": "A sentiment analysis framework using RoBERTa with Bi‐LSTM classification on Dynamic twitter data - S - ETRI Journal - Wiley Online Library",
+    "snippet": "This approach focused on evaluating the significance of syntactic data in processing emotions identified on social media platforms. A hybrid ...",
+    "host_name": "onlinelibrary.wiley.com",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://journals.sagepub.com/doi/10.1177/14413582231217126",
+    "name": "Simplifying Sentiment Analysis on Social Media: A Step-by-Step Approach - Sage Journals",
+    "snippet": "This tutorial presents a systematic guide to performing sentiment analysis on social media data, designed to be accessible to researchers and marketers.",
+    "host_name": "journals.sagepub.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://ieeexplore.ieee.org/document/10434704",
+    "name": "Mining Social Media Data for Sentiment Analysis and Trend Prediction - IEEE Xplore",
+    "snippet": "This research endeavors to harness these digital traces through sophisticated data mining techniques and predictive analytics to distill sentiments and forecast ...",
+    "host_name": "ieeexplore.ieee.org",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.itu.int/en/ITU-T/academia/kaleidoscope/2024/Documents/S3.3A-Framework-for-Fine-Grained-Sentiment-Analysis-on-Code-Mixed-Language-for-Social-Media-User-Behaviors.pdf",
+    "name": "[PDF] a framework for fine grained sentiment analysis on code-mixed language for social media user - ITU",
+    "snippet": "Here, we provide a framework that discovers sentiments from social media platforms, assesses, and transforms them into meaningful data.",
+    "host_name": "www.itu.int",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.mdpi.com/2673-4591/59/1/181",
+    "name": "A New Approach for Carrying Out Sentiment Analysis of Social Media Comments Using Natural Language Processing - MDPI",
+    "snippet": "It also explains the sentiment analysis framework and presents two real-world applications for both social sensing and sentiment analysis.",
+    "host_name": "www.mdpi.com",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.sprinklr.com/blog/social-media-sentiment-analysis",
+    "name": "Social Media Sentiment Analysis: An Enterprise-Level Framework - Sprinklr",
+    "snippet": "Learn how enterprises are using social media sentiment analysis to unlock emotional insight, improve CX, and inform real-time decisions.",
+    "host_name": "www.sprinklr.com",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://arxiv.org/html/2508.18108v1",
+    "name": "SentiMM: A Multimodal Multi-Agent Framework for Sentiment Analysis in Social Media",
+    "snippet": "To address these challenges, we propose SentiMM, a modular five-stage multi-agent framework that decomposes the sentiment analysis process into ...",
+    "host_name": "arxiv.org",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

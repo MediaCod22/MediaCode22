@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://www.thinkchina.sg/economy/trading-algorithm-who-responsible-when-ai-calls-shots",
+    "name": "Trading by algorithm: Who is responsible when AI calls the shots?",
+    "snippet": "A high-stakes showdown on Wall Street saw AI models, not humans, take the helm of trading — but when algorithms chase gains and cause chaos, ...",
+    "host_name": "www.thinkchina.sg",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://bookmap.com/blog/how-news-analytics-can-drive-smarter-trading-decisions",
+    "name": "How News Analytics Can Drive Smarter Trading Decisions - Bookmap",
+    "snippet": "Algorithms monitor keywords related to specific assets or market events. Systems assess whether the social media buzz is: Positive (bullish), or ...",
+    "host_name": "bookmap.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://medium.com/%40pta.forwork/event-driven-trading-building-algorithms-that-react-to-news-and-earnings-ea428e3cb850",
+    "name": "Event‑Driven Trading: Building Algorithms That React to News and",
+    "snippet": "Event‑driven trading is a systematic approach that turns real‑world events — like earnings releases, economic prints, product launches, ...",
+    "host_name": "medium.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://papers.ssrn.com/sol3/Delivery.cfm/5204030.pdf%3Fabstractid%3D5204030%26mirid%3D1%26type%3D2",
+    "name": "[PDF] How Does News Data Impacts Trading Decisions? - SSRN",
+    "snippet": "Algorithmic trading in the spot market using numerical data is a well-studied problem. However, performing algorithmic trading at a high ...",
+    "host_name": "papers.ssrn.com",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://academic.oup.com/raps/article/10/1/122/5555424",
+    "name": "First to “Read” the News: News Analytics and Algorithmic Trading",
+    "snippet": "We show that news analytics speed up the stock price and trading volume response to articles, but reduce liquidity.",
+    "host_name": "academic.oup.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://arxiv.org/html/2411.01368v1",
+    "name": "Combining Financial Data and News Articles for Stock Price  - arXiv",
+    "snippet": "We combine financial data in tabular format with textual news articles and employ pre-trained Large Language Models (LLMs) to predict market movements.",
+    "host_name": "arxiv.org",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.mdpi.com/2227-7390/10/12/2001",
+    "name": "Trading Stocks Based on Financial News Using Attention Mechanism",
+    "snippet": "Measuring the impact of financial news and social media on stock market modeling using time series mining techniques. Algorithms 2018, 11, 181. [Google ...",
+    "host_name": "www.mdpi.com",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.reddit.com/r/algotrading/comments/1hpn86m/an_ambitious_project_to_automate_eventbased_news",
+    "name": "An ambitious project to automate event-based news trading - Reddit",
+    "snippet": "I'm a CS student interested in developing an automated event-driven news trading AI agent and am reaching out to people who are interested in working together.",
+    "host_name": "www.reddit.com",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://quantra.quantinsti.com/glossary/News-Based-Trading",
+    "name": "News Based Trading - Quantra by QuantInsti",
+    "snippet": "Algorithmic news-based trading involves the use of algorithms to interpret news articles or news mentioned in tweets etc. These algorithms scan the articles ...",
+    "host_name": "quantra.quantinsti.com",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://stocksharp.com/topic/24720/news-based-trading-techniques-use-in-algorithmic-trading",
+    "name": "News-Based Trading techniques use in Algorithmic Trading",
+    "snippet": "News-Based Trading is a quantitative analysis technique that involves making trading decisions based on news and events that affect ...",
+    "host_name": "stocksharp.com",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]
